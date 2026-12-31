@@ -1,0 +1,6 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/kunal950/chatAppBackend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/kunal950/ChatAppFrontend.git
